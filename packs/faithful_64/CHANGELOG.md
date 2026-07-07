@@ -1,6 +1,9 @@
 # Changelog
 
-## [0.0.2a]
+## [0.0.3]
+- Update to version schema 3
+
+## [0.0.2-a]
 - Fixed profile icons
 
 ## [0.0.2]

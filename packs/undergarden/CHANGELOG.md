@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.0.4]
+- Update to version schema 3
+
+
 ## [0.0.3]
 - Fixed the profile schema version
 - Bump pack version for mc 26.2

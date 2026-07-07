@@ -1,12 +1,18 @@
 {
-  "version" : 2,
-  "priority" : 100,
+  "version" : 3,
   "resolution" : {
     "map_size" : 32
   },
   "surface": {
     "mode": "repaint",
     "zero_layer_source": "surface"
+  },
+  "decay": {
+    "enabled": true,
+    "grace_seconds": 78,
+    "ramp_seconds": 23,
+    "chance": 0.045,
+    "depth_bias": 0.34
   },
   "supported_blocks": [
     "minecraft:red_sand"
