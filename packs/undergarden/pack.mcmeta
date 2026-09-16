@@ -2,8 +2,8 @@
   "pack": {
     "description": "Undergarden Imprints\nSoft Imprints profile(s)",
     "pack_format": 34,
-    "supported_formats": [34, 88],
+    "supported_formats": [34, 64],
     "min_format": [34, 0],
-    "max_format": [88.0, 0]
+    "max_format": [97, 1]
   }
 }
